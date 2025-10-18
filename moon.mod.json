@@ -1,0 +1,11 @@
+{
+  "name": "game/example",
+  "version": "0.0.1",
+  "deps": {
+    "Yoorkin/rabbit-tea": "0.9.7"
+  },
+  "readme": "README.md",
+  "license": "Apache-2.0",
+  "source": "main",
+  "preferred-target": "js"
+}
